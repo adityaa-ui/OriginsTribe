@@ -1,0 +1,211 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface-alabaster: #faf9f5;
+  --surface-stone-mist: #f2f0e8;
+  --surface-canopy: #0f221a;
+  --surface-pine-moss: #162b22;
+  --surface-obsidian: #0a110e;
+  --hairline-light: rgba(15, 34, 26, 0.1);
+  --hairline-dark: rgba(242, 240, 232, 0.1);
+  --accent-sage: #6b9470;
+  --accent-moss: #9ec485;
+  --accent-cedar: #b86b43;
+  --ink-light: #131c17;
+  --ink-light-muted: #526058;
+  --ink-dark: #f2f0e8;
+  --ink-dark-muted: #9eaca3;
+}
+
+html {
+  background-color: #0a110e;
+  color: #131c17;
+  overflow-x: clip;
+}
+
+body {
+  background-color: #f2f0e8;
+  color: #131c17;
+  overflow-x: clip;
+}
+
+/* Subtle 2.5% paper-grain SVG noise overlay for editorial Stone Mist bands */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.032'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 220px 220px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hairline-light {
+  border-color: rgba(15, 34, 26, 0.1);
+}
+
+.hairline-dark {
+  border-color: rgba(242, 240, 232, 0.1);
+}
+
+/* Ken Burns gentle drift for hero backdrop */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.06) translate3d(-1.2%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Ambient equalizer bars for navbar sound toggle */
+@keyframes eqPulse {
+  0%, 100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.eq-bar-1 {
+  animation: eqPulse 0.9s ease-in-out infinite;
+}
+.eq-bar-2 {
+  animation: eqPulse 0.7s ease-in-out 0.2s infinite;
+}
+.eq-bar-3 {
+  animation: eqPulse 1.05s ease-in-out 0.1s infinite;
+}
+
+/* Laser ray pulse for Material Traceability Engine */
+@keyframes rayFlow {
+  0% {
+    stroke-dashoffset: 180;
+    opacity: 0.25;
+  }
+  45% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.25;
+  }
+}
+
+.laser-ray {
+  stroke-dasharray: 48 132;
+  animation: rayFlow 3.2s linear infinite;
+}
+
+/* Ambient gliding birds across Band 8 sky */
+@keyframes birdGlide {
+  0% {
+    transform: translate3d(-12vw, 18px, 0) scale(0.85);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.7;
+  }
+  85% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(112vw, -26px, 0) scale(1);
+    opacity: 0;
+  }
+}
+
+.animate-bird-1 {
+  animation: birdGlide 34s linear infinite;
+}
+.animate-bird-2 {
+  animation: birdGlide 42s linear 8s infinite;
+}
+
+@keyframes cloudDrift {
+  0% {
+    transform: translate3d(-4%, 0, 0);
+  }
+  50% {
+    transform: translate3d(4%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-4%, 0, 0);
+  }
+}
+
+.animate-cloud-drift {
+  animation: cloudDrift 28s ease-in-out infinite;
+}
+
+@keyframes stockBlink {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.88);
+  }
+}
+
+.dot-blink {
+  animation: stockBlink 2s ease-in-out infinite;
+}
+
+/* Legacy helpers kept for secondary routes */
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ken-burns,
+  .eq-bar-1,
+  .eq-bar-2,
+  .eq-bar-3,
+  .laser-ray,
+  .animate-bird-1,
+  .animate-bird-2,
+  .animate-cloud-drift,
+  .dot-blink {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f221a;
+}
+::-webkit-scrollbar-thumb {
+  background: #3b5240;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6b9470;
+}

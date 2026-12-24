@@ -1,0 +1,212 @@
+[
+    {
+        "prefix":  "stripe",
+        "orig":  "800x800 (45).png",
+        "path":  "public/images/products/wooden-hair-brush/stripe-01.png"
+    },
+    {
+        "prefix":  "stripe",
+        "orig":  "800x800 (52).jpeg",
+        "path":  "public/images/products/wooden-hair-brush/stripe-02.jpeg"
+    },
+    {
+        "prefix":  "stripe",
+        "orig":  "800x800 (53).jpeg",
+        "path":  "public/images/products/wooden-hair-brush/stripe-03.jpeg"
+    },
+    {
+        "prefix":  "oval",
+        "orig":  "800x800 (57).jpeg",
+        "path":  "public/images/products/wooden-hair-brush/oval-01.jpeg"
+    },
+    {
+        "prefix":  "oval",
+        "orig":  "800x800 (58).jpeg",
+        "path":  "public/images/products/wooden-hair-brush/oval-02.jpeg"
+    },
+    {
+        "prefix":  "oval",
+        "orig":  "800x800 (59).jpeg",
+        "path":  "public/images/products/wooden-hair-brush/oval-03.jpeg"
+    },
+    {
+        "prefix":  "double-wall-tea",
+        "orig":  "800x800 (39).jpeg",
+        "path":  "public/images/products/bottles-coffee-mugs/double-wall-tea-01.jpeg"
+    },
+    {
+        "prefix":  "double-wall-tea",
+        "orig":  "800x800 (39).png",
+        "path":  "public/images/products/bottles-coffee-mugs/double-wall-tea-02.png"
+    },
+    {
+        "prefix":  "double-wall-glass",
+        "orig":  "800x800 (42).jpeg",
+        "path":  "public/images/products/bottles-coffee-mugs/double-wall-glass-01.jpeg"
+    },
+    {
+        "prefix":  "double-wall-glass",
+        "orig":  "800x800 (42).png",
+        "path":  "public/images/products/bottles-coffee-mugs/double-wall-glass-02.png"
+    },
+    {
+        "prefix":  "jute-glass-bottle",
+        "orig":  "800x800 (21).png",
+        "path":  "public/images/products/bottles-coffee-mugs/jute-glass-bottle-01.png"
+    },
+    {
+        "prefix":  "jute-glass-bottle",
+        "orig":  "800x800 (22).png",
+        "path":  "public/images/products/bottles-coffee-mugs/jute-glass-bottle-02.png"
+    },
+    {
+        "prefix":  "jute-glass-bottle",
+        "orig":  "800x800 (23).png",
+        "path":  "public/images/products/bottles-coffee-mugs/jute-glass-bottle-03.png"
+    },
+    {
+        "prefix":  "glass-tea-cup",
+        "orig":  "800x800 (44).png",
+        "path":  "public/images/products/bottles-coffee-mugs/glass-tea-cup-01.png"
+    },
+    {
+        "prefix":  "glass-tea-cup",
+        "orig":  "800x800 (45).jpeg",
+        "path":  "public/images/products/bottles-coffee-mugs/glass-tea-cup-02.jpeg"
+    },
+    {
+        "prefix":  "insulated-flask",
+        "orig":  "800x800 (35).jpeg",
+        "path":  "public/images/products/bottles-coffee-mugs/insulated-flask-01.jpeg"
+    },
+    {
+        "prefix":  "insulated-flask",
+        "orig":  "800x800 (36).jpeg",
+        "path":  "public/images/products/bottles-coffee-mugs/insulated-flask-02.jpeg"
+    },
+    {
+        "prefix":  "insulated-flask",
+        "orig":  "800x800 (37).jpeg",
+        "path":  "public/images/products/bottles-coffee-mugs/insulated-flask-03.jpeg"
+    },
+    {
+        "prefix":  "notebook",
+        "orig":  "1200x1200 (1).jpeg",
+        "path":  "public/images/products/notebook-diaries/notebook-01.jpeg"
+    },
+    {
+        "prefix":  "notebook",
+        "orig":  "1200x1200.jpeg",
+        "path":  "public/images/products/notebook-diaries/notebook-02.jpeg"
+    },
+    {
+        "prefix":  "notebook",
+        "orig":  "800x800 (1).jpg",
+        "path":  "public/images/products/notebook-diaries/notebook-03.jpg"
+    },
+    {
+        "prefix":  "notebook",
+        "orig":  "800x800 (1).png",
+        "path":  "public/images/products/notebook-diaries/notebook-04.png"
+    },
+    {
+        "prefix":  "notebook",
+        "orig":  "800x800 (10).png",
+        "path":  "public/images/products/notebook-diaries/notebook-05.png"
+    },
+    {
+        "prefix":  "notebook",
+        "orig":  "800x800 (11).png",
+        "path":  "public/images/products/notebook-diaries/notebook-06.png"
+    },
+    {
+        "prefix":  "desk",
+        "orig":  "Q1.png",
+        "path":  "public/images/products/desk-accessories/desk-01.png"
+    },
+    {
+        "prefix":  "desk",
+        "orig":  "Q10.jpg",
+        "path":  "public/images/products/desk-accessories/desk-02.jpg"
+    },
+    {
+        "prefix":  "desk",
+        "orig":  "Q11.jpg",
+        "path":  "public/images/products/desk-accessories/desk-03.jpg"
+    },
+    {
+        "prefix":  "desk",
+        "orig":  "Q12.jpg",
+        "path":  "public/images/products/desk-accessories/desk-04.jpg"
+    },
+    {
+        "prefix":  "desk",
+        "orig":  "Q13.jpg",
+        "path":  "public/images/products/desk-accessories/desk-05.jpg"
+    },
+    {
+        "prefix":  "desk",
+        "orig":  "Q14.jpg",
+        "path":  "public/images/products/desk-accessories/desk-06.jpg"
+    },
+    {
+        "prefix":  "pen",
+        "orig":  "P1.png",
+        "path":  "public/images/products/pens/pen-01.png"
+    },
+    {
+        "prefix":  "pen",
+        "orig":  "P10.png",
+        "path":  "public/images/products/pens/pen-02.png"
+    },
+    {
+        "prefix":  "pen",
+        "orig":  "P10a.jpg",
+        "path":  "public/images/products/pens/pen-03.jpg"
+    },
+    {
+        "prefix":  "pen",
+        "orig":  "P10b.png",
+        "path":  "public/images/products/pens/pen-04.png"
+    },
+    {
+        "prefix":  "pen",
+        "orig":  "P10c.png",
+        "path":  "public/images/products/pens/pen-05.png"
+    },
+    {
+        "prefix":  "pen",
+        "orig":  "P11.png",
+        "path":  "public/images/products/pens/pen-06.png"
+    },
+    {
+        "prefix":  "other",
+        "orig":  "F-1.jpg",
+        "path":  "public/images/products/others/other-01.jpg"
+    },
+    {
+        "prefix":  "other",
+        "orig":  "F-2.png",
+        "path":  "public/images/products/others/other-02.png"
+    },
+    {
+        "prefix":  "other",
+        "orig":  "F-3.jpg",
+        "path":  "public/images/products/others/other-03.jpg"
+    },
+    {
+        "prefix":  "other",
+        "orig":  "F-4.jpg",
+        "path":  "public/images/products/others/other-04.jpg"
+    },
+    {
+        "prefix":  "other",
+        "orig":  "F-5.png",
+        "path":  "public/images/products/others/other-05.png"
+    },
+    {
+        "prefix":  "other",
+        "orig":  "F-6.jpg",
+        "path":  "public/images/products/others/other-06.jpg"
+    }
+]
