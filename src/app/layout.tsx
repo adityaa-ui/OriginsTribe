@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { Instrument_Serif, Barlow_Condensed, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
 import { CartProvider } from '@/context/CartContext';
-
+import { Analytics } from "@vercel/analytics/next";
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700', '800'],
@@ -43,6 +43,7 @@ export default function RootLayout({
     >
       <body className="min-h-screen bg-stone-mist text-pine-ink font-sans antialiased selection:bg-aged-cedar selection:text-alabaster">
         <CartProvider>{children}</CartProvider>
+        <Analytics />
       </body>
     </html>
   );
