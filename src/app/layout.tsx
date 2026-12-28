@@ -2,6 +2,9 @@ import type { Metadata } from 'next';
 import { Instrument_Serif, Barlow_Condensed, Plus_Jakarta_Sans } from 'next/font/google';
 import './globals.css';
 import { CartProvider } from '@/context/CartContext';
+import { ThemeProvider } from '@/context/ThemeContext';
+import { PageTransitionProvider } from '@/components/motion/PageTransitionProvider';
+import { ViewMoreCursor } from '@/components/motion/ViewMoreCursor';
 import { Analytics } from "@vercel/analytics/next";
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -39,10 +42,26 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      data-ot-theme="cedar"
+      suppressHydrationWarning
       className={`${plusJakartaSans.variable} ${instrumentSerif.variable} ${barlowCondensed.variable}`}
     >
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem('ot-theme-v1');if(t==='obsidian'||t==='linen'||t==='cedar'){document.documentElement.setAttribute('data-ot-theme',t);}}catch(e){}})();`,
+          }}
+        />
+      </head>
       <body className="min-h-screen bg-stone-mist text-pine-ink font-sans antialiased selection:bg-aged-cedar selection:text-alabaster">
-        <CartProvider>{children}</CartProvider>
+        <ThemeProvider>
+          <CartProvider>
+            <PageTransitionProvider>
+              {children}
+              <ViewMoreCursor />
+            </PageTransitionProvider>
+          </CartProvider>
+        </ThemeProvider>
         <Analytics />
       </body>
     </html>

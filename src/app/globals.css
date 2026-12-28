@@ -17,6 +17,87 @@
   --ink-light-muted: #526058;
   --ink-dark: #f2f0e8;
   --ink-dark-muted: #9eaca3;
+
+  /* 3-State Swiss Editorial Theme Tokens (Default: Cedar Editorial) */
+  --ot-canvas: #f2f0e8;
+  --ot-surface: #faf9f5;
+  --ot-ink: #0f221a;
+  --ot-muted: #526058;
+  --ot-caption: #b86b43;
+  --ot-accent: #b86b43;
+  --ot-accent-ink: #faf9f5;
+  --ot-hairline: rgba(184, 107, 67, 0.32);
+  --ot-placeholder: #e2d9ce;
+  --ot-header-bg: rgba(242, 240, 232, 0.86);
+  --ot-curtain-bg: #0a110e;
+  --ot-curtain-ink: #f2f0e8;
+  --ot-cursor-bg: #b86b43;
+  --ot-cursor-ink: #faf9f5;
+  --ot-btn-bg: #0f221a;
+  --ot-btn-ink: #faf9f5;
+}
+
+html[data-ot-theme='obsidian'] {
+  --ot-canvas: #0a110e;
+  --ot-surface: #121e18;
+  --ot-ink: #f2f0e8;
+  --ot-muted: #9eaca3;
+  --ot-caption: #f2f0e8;
+  --ot-accent: #6b9470;
+  --ot-accent-ink: #0a110e;
+  --ot-hairline: rgba(242, 240, 232, 0.14);
+  --ot-placeholder: #1b2620;
+  --ot-header-bg: rgba(10, 17, 14, 0.84);
+  --ot-curtain-bg: #f2f0e8;
+  --ot-curtain-ink: #0f221a;
+  --ot-cursor-bg: #9ec485;
+  --ot-cursor-ink: #0a110e;
+  --ot-btn-bg: #f2f0e8;
+  --ot-btn-ink: #0a110e;
+}
+
+html[data-ot-theme='linen'] {
+  --ot-canvas: #f2f0e8;
+  --ot-surface: #faf9f5;
+  --ot-ink: #0f221a;
+  --ot-muted: #526058;
+  --ot-caption: #0f221a;
+  --ot-accent: #0f221a;
+  --ot-accent-ink: #faf9f5;
+  --ot-hairline: rgba(15, 34, 26, 0.14);
+  --ot-placeholder: #e2dfd5;
+  --ot-header-bg: rgba(242, 240, 232, 0.86);
+  --ot-curtain-bg: #0a110e;
+  --ot-curtain-ink: #f2f0e8;
+  --ot-cursor-bg: #b86b43;
+  --ot-cursor-ink: #faf9f5;
+  --ot-btn-bg: #0f221a;
+  --ot-btn-ink: #faf9f5;
+}
+
+html[data-ot-theme='cedar'] {
+  --ot-canvas: #f2f0e8;
+  --ot-surface: #faf9f5;
+  --ot-ink: #0f221a;
+  --ot-muted: #526058;
+  --ot-caption: #b86b43;
+  --ot-accent: #b86b43;
+  --ot-accent-ink: #faf9f5;
+  --ot-hairline: rgba(184, 107, 67, 0.32);
+  --ot-placeholder: #e2d9ce;
+  --ot-header-bg: rgba(242, 240, 232, 0.86);
+  --ot-curtain-bg: #0a110e;
+  --ot-curtain-ink: #f2f0e8;
+  --ot-cursor-bg: #b86b43;
+  --ot-cursor-ink: #faf9f5;
+  --ot-btn-bg: #0f221a;
+  --ot-btn-ink: #faf9f5;
+}
+
+.ot-theme-transition {
+  transition-property: background-color, color, border-color;
+  transition-duration: 0.45s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 html {

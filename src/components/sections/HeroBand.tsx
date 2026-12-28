@@ -24,17 +24,12 @@ export function HeroBand({
   onOpenB2B,
 }: HeroBandProps) {
   const sectionRef = useRef<HTMLElement | null>(null);
-  const [boardExpanded, setBoardExpanded] = useState(true);
+  const [boardExpanded, setBoardExpanded] = useState(false);
   const [prefersReduced, setPrefersReduced] = useState(false);
 
   const featuredBottle = PRODUCTS.find((p) => p.id === 'ot-bcm-02') || PRODUCTS[0];
 
-  // Collapse marketplace board by default on mobile (< 768px)
   useEffect(() => {
-    const mq = window.matchMedia('(max-width: 767px)');
-    if (mq.matches) {
-      setBoardExpanded(false);
-    }
     const reducedMq = window.matchMedia('(prefers-reduced-motion: reduce)');
     setPrefersReduced(reducedMq.matches);
   }, []);
@@ -98,10 +93,10 @@ export function HeroBand({
         />
       </div>
 
-      {/* z-[5] Top-Right Hanging Drop-Down Marketplace Board (anchored cleanly below dark pill navbar) */}
+      {/* z-[5] Top-Right Hanging Drop-Down Marketplace Board (anchored cleanly below pill navbar) */}
       <motion.div
         style={{ y: prefersReduced ? 0 : boardScrollY }}
-        className="fixed md:absolute top-[74px] md:top-[84px] right-4 md:right-7 z-[45] md:z-[5] flex flex-col items-center"
+        className="fixed md:absolute top-[68px] md:top-[76px] right-4 md:right-6 z-[45] md:z-[5] flex flex-col items-end"
       >
         {boardExpanded ? (
           <div
@@ -245,7 +240,7 @@ export function HeroBand({
         >
           <motion.p
             style={{ y: prefersReduced ? 0 : wordmarkMouseY }}
-            className="font-sans text-[clamp(3.2rem,12.2vw,11.6rem)] font-bold uppercase leading-[0.86] tracking-[-0.045em] text-[#2E4035]/90 text-center whitespace-nowrap"
+            className="font-sans text-[clamp(2.85rem,10.6vw,10.2rem)] font-bold uppercase leading-[0.88] tracking-[-0.04em] text-[#2E4035]/90 text-center whitespace-nowrap px-4"
           >
             Origins Tribe
           </motion.p>
@@ -272,7 +267,7 @@ export function HeroBand({
 
             <div className="flex flex-wrap items-center gap-2 pt-0.5">
               <a
-                href="#catalog-field"
+                href="#top-products"
                 className="inline-flex items-center gap-2 rounded-full bg-aged-cedar px-5 py-2.5 text-[11.5px] font-semibold text-alabaster shadow-[0_10px_24px_rgba(184,107,67,0.3)] transition-all duration-300 hover:-translate-y-0.5 hover:opacity-95"
               >
                 <span>Shop Sustainable Goods</span>
@@ -347,7 +342,7 @@ export function HeroBand({
           </div>
 
           <a
-            href="#sustainability"
+            href="#top-products"
             className="inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.12em] text-canopy/80 hover:text-canopy transition-colors mx-auto sm:mx-0"
           >
             <span>Scroll to explore</span>

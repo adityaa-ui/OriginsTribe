@@ -4,6 +4,7 @@ export type CategoryName =
   | 'Desk Accessories'
   | 'Notebook & Diaries'
   | 'Pens'
+  | 'Gift Sets'
   | 'Others';
 
 export interface MarketplaceLinks {
@@ -35,6 +36,12 @@ export interface Product {
   marketplaceLinks: MarketplaceLinks;
   b2bEligible: boolean;
   ritualTags: ('morning' | 'desk' | 'travel' | 'gifting')[];
+  /** Optional list of individual items bundled inside a gift set SKU */
+  itemsIncluded?: string[];
+  /** Minimum order quantity for B2B / corporate gifting SKUs */
+  moq?: number;
+  /** Flags default placeholder pricing pending final Origins Tribe catalog confirmation */
+  priceIsPlaceholder?: boolean;
 }
 
 export interface CategoryMeta {
@@ -86,6 +93,14 @@ export const CATEGORIES: CategoryMeta[] = [
     color: '#2C4A42',
     driveFileCount: 57,
     materialNote: 'Refillable bamboo barrels & recycled paper craft',
+  },
+  {
+    name: 'Gift Sets',
+    slug: 'gift-sets',
+    shortLabel: 'Gift Sets',
+    color: '#2D4739',
+    driveFileCount: 5,
+    materialNote: 'Curated 3-in-1 bamboo corporate gift sets in rigid matte boxes',
   },
   {
     name: 'Others',
@@ -517,5 +532,151 @@ export const PRODUCTS: Product[] = [
     marketplaceLinks: DEFAULT_LINKS,
     b2bEligible: true,
     ritualTags: ['desk', 'gifting'],
+  },
+  // ── 3-In-1 Bamboo Gift Sets (GS14 Series) ──────────────────────────────────
+  {
+    id: 'ot-gs14-a',
+    slug: 'gs14-a-3-in-1-bamboo-gift-set',
+    name: 'GS14-A — 3-In-1 Bamboo Gift Set',
+    category: 'Gift Sets',
+    categorySlug: 'gift-sets',
+    tagline: '450 mL Bamboo & Steel Bottle · Bamboo Pen · Metal & Bamboo Keychain',
+    description:
+      'Signature corporate gifting set presented in a rigid matte-black keepsake box. Pairs a 450 mL bamboo-wrapped stainless steel bottle with a hexagonal bamboo stylus pen and a matching metal & bamboo keychain. Laser logo engraving available for bulk orders.',
+    price: 1299,
+    priceNote: 'Placeholder estimate — confirm final price & MOQ (25 units)',
+    priceIsPlaceholder: true,
+    moq: 25,
+    sku: 'GS14-A',
+    itemsIncluded: [
+      '450 mL Bamboo & Stainless Steel Bottle',
+      'Hexagonal Bamboo Pen With Stylus',
+      'Metal & Bamboo Keychain',
+    ],
+    images: ['/images/products/gift-sets/gs14-a.jpg'],
+    materials: ['Natural Bamboo', '304 Stainless Steel', 'Brushed Metal Alloy'],
+    plasticSavedGrams: 340,
+    biodegradeWindow: '5+ year reusable set',
+    originRegion: 'Curated in Chennai, India',
+    impactBadge: '3-In-1 Gift Box',
+    marketplaceLinks: DEFAULT_LINKS,
+    b2bEligible: true,
+    ritualTags: ['desk', 'travel', 'gifting'],
+  },
+  {
+    id: 'ot-gs14-b',
+    slug: 'gs14-b-3-in-1-bamboo-gift-set',
+    name: 'GS14-B — 3-In-1 Bamboo Gift Set',
+    category: 'Gift Sets',
+    categorySlug: 'gift-sets',
+    tagline: '500 mL Bamboo & Steel Bottle · Bamboo Pen · Metal & Bamboo Keychain',
+    description:
+      'Full-capacity everyday gift box pairing a 500 mL bamboo-wrapped stainless steel bottle with a hexagonal bamboo stylus pen and a metal & bamboo keychain. Designed for employee onboarding, conferences, and festive corporate gifting.',
+    price: 1399,
+    priceNote: 'Placeholder estimate — confirm final price & MOQ (25 units)',
+    priceIsPlaceholder: true,
+    moq: 25,
+    sku: 'GS14-B',
+    itemsIncluded: [
+      '500 mL Bamboo & Stainless Steel Bottle',
+      'Hexagonal Bamboo Pen With Stylus',
+      'Metal & Bamboo Keychain',
+    ],
+    images: ['/images/products/gift-sets/gs14-b.jpg'],
+    materials: ['Natural Bamboo', '304 Stainless Steel', 'Brushed Metal Alloy'],
+    plasticSavedGrams: 365,
+    biodegradeWindow: '5+ year reusable set',
+    originRegion: 'Curated in Chennai, India',
+    impactBadge: '500 mL Gift Set',
+    marketplaceLinks: DEFAULT_LINKS,
+    b2bEligible: true,
+    ritualTags: ['desk', 'travel', 'gifting'],
+  },
+  {
+    id: 'ot-gs14-c',
+    slug: 'gs14-c-3-in-1-bamboo-gift-set',
+    name: 'GS14-C — 3-In-1 Bamboo Gift Set',
+    category: 'Gift Sets',
+    categorySlug: 'gift-sets',
+    tagline: '450 mL Bottle w/ Bamboo Lid & Loop · Pen · Bamboo Keychain',
+    description:
+      'Travel-ready 3-in-1 bamboo gift box featuring a 450 mL bamboo & stainless steel bottle with a woven carry loop on the bamboo lid, a hexagonal bamboo stylus pen, and a matching bamboo keychain.',
+    price: 1349,
+    priceNote: 'Placeholder estimate — confirm final price & MOQ (25 units)',
+    priceIsPlaceholder: true,
+    moq: 25,
+    sku: 'GS14-C',
+    itemsIncluded: [
+      '450 mL Bamboo & Stainless Steel Bottle With Bamboo Lid & Carry Loop',
+      'Hexagonal Bamboo Pen With Stylus',
+      'Bamboo Keychain',
+    ],
+    images: ['/images/products/gift-sets/gs14-c.jpg'],
+    materials: ['Natural Bamboo', '304 Stainless Steel', 'Braided Carry Cord'],
+    plasticSavedGrams: 350,
+    biodegradeWindow: '5+ year reusable set',
+    originRegion: 'Curated in Chennai, India',
+    impactBadge: 'Carry-Loop Edition',
+    marketplaceLinks: DEFAULT_LINKS,
+    b2bEligible: true,
+    ritualTags: ['morning', 'travel', 'gifting'],
+  },
+  {
+    id: 'ot-gs14-d',
+    slug: 'gs14-d-3-in-1-bamboo-gift-set',
+    name: 'GS14-D — 3-In-1 Bamboo Gift Set',
+    category: 'Gift Sets',
+    categorySlug: 'gift-sets',
+    tagline: 'Glass Bottle w/ Jute Cover & Lid · Pen · Metal & Bamboo Keychain',
+    description:
+      'Tactile botanical gift box combining a clear glass bottle wrapped in woven natural jute with a bamboo dori lid, a hexagonal bamboo stylus pen, and a metal & bamboo keychain.',
+    price: 1249,
+    priceNote: 'Placeholder estimate — confirm final price & MOQ (25 units)',
+    priceIsPlaceholder: true,
+    moq: 25,
+    sku: 'GS14-D',
+    itemsIncluded: [
+      'Glass Bottle With Jute Cover & Bamboo Lid',
+      'Hexagonal Bamboo Pen With Stylus',
+      'Metal & Bamboo Keychain',
+    ],
+    images: ['/images/products/gift-sets/gs14-d.jpg'],
+    materials: ['Borosilicate Glass', 'Woven Natural Jute', 'Natural Bamboo'],
+    plasticSavedGrams: 355,
+    biodegradeWindow: '5+ year reusable set',
+    originRegion: 'Curated in Chennai, India',
+    impactBadge: 'Jute & Glass Set',
+    marketplaceLinks: DEFAULT_LINKS,
+    b2bEligible: true,
+    ritualTags: ['morning', 'desk', 'gifting'],
+  },
+  {
+    id: 'ot-gs14-p',
+    slug: 'gs14-p-3-in-1-bamboo-gift-set',
+    name: 'GS14-P — 3-In-1 Bamboo Gift Set',
+    category: 'Gift Sets',
+    categorySlug: 'gift-sets',
+    tagline: 'Premium 500 mL Bamboo Bottle w/ Lid · Pen · Keychain',
+    description:
+      'Flagship executive corporate gift box featuring a premium 500 mL bamboo & stainless steel bottle with a matching solid bamboo lid, a hexagonal bamboo stylus pen, and a sleek rectangular metal & bamboo keychain.',
+    price: 1499,
+    priceNote: 'Placeholder estimate — confirm final price & MOQ (25 units)',
+    priceIsPlaceholder: true,
+    moq: 25,
+    sku: 'GS14-P',
+    itemsIncluded: [
+      'Premium 500 mL Bamboo & Stainless Steel Bottle With Bamboo Lid',
+      'Hexagonal Bamboo Pen With Stylus',
+      'Metal & Bamboo Keychain',
+    ],
+    images: ['/images/products/gift-sets/gs14-p.jpg'],
+    materials: ['Premium Natural Bamboo', '304 Stainless Steel', 'Brushed Metal Alloy'],
+    plasticSavedGrams: 390,
+    biodegradeWindow: '5+ year reusable set',
+    originRegion: 'Curated in Chennai, India',
+    impactBadge: 'Executive Flagship',
+    marketplaceLinks: DEFAULT_LINKS,
+    b2bEligible: true,
+    ritualTags: ['desk', 'travel', 'gifting'],
   },
 ];

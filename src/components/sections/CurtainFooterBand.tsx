@@ -6,9 +6,10 @@ import { EDITORIAL_CARDS } from '@/data/siteContent';
 
 interface CurtainFooterBandProps {
   onOpenB2B: () => void;
+  variant?: 'curtain' | 'static';
 }
 
-export function CurtainFooterBand({ onOpenB2B }: CurtainFooterBandProps) {
+export function CurtainFooterBand({ onOpenB2B, variant = 'curtain' }: CurtainFooterBandProps) {
   const footerRef = useRef<HTMLElement | null>(null);
   const [footerHeight, setFooterHeight] = useState(420);
   const [email, setEmail] = useState('');
@@ -44,7 +45,7 @@ export function CurtainFooterBand({ onOpenB2B }: CurtainFooterBandProps) {
         id="editorial-sheet"
         data-nav-theme="light"
         className="relative z-10 w-full rounded-b-[28px] border-b-[10px] border-aged-cedar bg-alabaster text-pine-ink shadow-[0_24px_64px_rgba(0,0,0,0.4)] transition-[margin-bottom]"
-        style={{ marginBottom: `${footerHeight}px` }}
+        style={variant === 'curtain' ? { marginBottom: `${footerHeight}px` } : undefined}
       >
         <div className="mx-auto max-w-[1320px] px-5 md:px-10 py-16 md:py-20">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -85,10 +86,14 @@ export function CurtainFooterBand({ onOpenB2B }: CurtainFooterBandProps) {
         </div>
       </div>
 
-      {/* Fixed Forest Obsidian Curtain Footer */}
+      {/* Forest Obsidian Footer (Curtain on /, normal static flow on /shop & /product/[slug]) */}
       <footer
         ref={footerRef}
-        className="fixed bottom-0 left-0 right-0 z-0 bg-obsidian text-linen-ink px-5 md:px-10 pt-14 pb-8"
+        className={
+          variant === 'static'
+            ? 'relative z-20 bg-obsidian text-linen-ink px-5 md:px-10 pt-14 pb-8'
+            : 'fixed bottom-0 left-0 right-0 z-0 bg-obsidian text-linen-ink px-5 md:px-10 pt-14 pb-8'
+        }
       >
         <div className="mx-auto max-w-[1320px] flex flex-col justify-between gap-12">
           {/* Top Split */}

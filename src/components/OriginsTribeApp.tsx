@@ -7,7 +7,9 @@ import { SplitNavbar } from '@/components/layout/SplitNavbar';
 import { ProductQuickViewDrawer } from '@/components/layout/ProductQuickViewDrawer';
 import { CorporateInquiryModal } from '@/components/layout/CorporateInquiryModal';
 import { RitualFinderDrawer } from '@/components/layout/RitualFinderDrawer';
+import { IntroLoader } from '@/components/sections/IntroLoader';
 import { HeroBand } from '@/components/sections/HeroBand';
+import { TopProductShowcase } from '@/components/sections/TopProductShowcase';
 import { BotanicalStoryBand } from '@/components/sections/BotanicalStoryBand';
 import { TelemetryBand } from '@/components/sections/TelemetryBand';
 import { EcosystemBentoBand } from '@/components/sections/EcosystemBentoBand';
@@ -23,6 +25,7 @@ export function OriginsTribeApp() {
   const [b2bOpen, setB2bOpen] = useState(false);
   const [b2bProduct, setB2bProduct] = useState('');
   const [finderOpen, setFinderOpen] = useState(false);
+  const [introPhase, setIntroPhase] = useState<'loading' | 'flying' | 'done'>('done');
 
   const openB2B = (productName?: string) => {
     setB2bProduct(productName || '');
@@ -32,15 +35,22 @@ export function OriginsTribeApp() {
   return (
     <LenisProvider>
       <div className="relative min-h-screen w-full bg-obsidian">
-        <SplitNavbar onOpenB2B={() => openB2B()} />
+        <IntroLoader onPhaseChange={setIntroPhase} />
+        <SplitNavbar
+          onOpenB2B={() => openB2B()}
+          logoHidden={introPhase === 'loading' || introPhase === 'flying'}
+        />
 
-        <main className="relative z-10 w-full">
+        <main className="relative z-10 w-full bg-obsidian">
           {/* Band 1: Full-Bleed Dual-Purpose Hero */}
           <HeroBand
             onSelectProduct={setSelectedProduct}
             onSelectCategory={(cat) => setSelectedCategory(cat)}
             onOpenB2B={() => openB2B()}
           />
+
+          {/* Band 1.5: Shop By Category, Explore by Sustainability & GS14 Gift Sets */}
+          <TopProductShowcase onOpenB2B={openB2B} />
 
           {/* Band 2: Photo Cross-Fade -> Scroll-Scrubbed Botanical SVG Storytelling */}
           <BotanicalStoryBand />

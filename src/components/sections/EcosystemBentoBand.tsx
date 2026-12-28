@@ -49,7 +49,7 @@ export function EcosystemBentoBand({ onOpenB2B }: EcosystemBentoBandProps) {
     <section
       id="traceability"
       data-nav-theme="dark"
-      className="relative w-full bg-obsidian text-linen-ink pb-28 pt-6 px-5 md:px-10"
+      className="relative z-10 scroll-mt-24 w-full bg-obsidian text-linen-ink pb-28 pt-6 px-5 md:px-10"
     >
       <div className="mx-auto max-w-[1320px] grid grid-cols-1 lg:grid-cols-2 gap-5">
         {/* Top-Left: Material Traceability Ray Engine */}
