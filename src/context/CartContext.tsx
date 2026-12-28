@@ -16,34 +16,7 @@ export interface CartItem {
   image: string;
 }
 
-const DEFAULT_CART: CartItem[] = [
-  {
-    id: 'bamboo-flask-500',
-    name: 'Insulated Bamboo Flask',
-    variant: '500 ml · Matte Steel Core',
-    price: 1199,
-    qty: 1,
-    weightG: 310,
-    plasticG: 420,
-    co2Kg: 14.8,
-    waterKl: 0.42,
-    landSqm: 0.18,
-    image: '/images/img-0f8a88deeb8d.png',
-  },
-  {
-    id: 'cane-toothbrush-set',
-    name: 'Artisan Bamboo Toothbrush Set',
-    variant: 'Pack of 4 · Charcoal Bristles',
-    price: 649,
-    qty: 1,
-    weightG: 180,
-    plasticG: 220,
-    co2Kg: 0.9,
-    waterKl: 0.05,
-    landSqm: 0.06,
-    image: '/images/img-7376db469b71.png',
-  },
-];
+const DEFAULT_CART: CartItem[] = [];
 
 interface CartContextValue {
   items: CartItem[];
@@ -75,7 +48,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
       const saved = window.localStorage.getItem(STORAGE_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed) && parsed.length > 0) {
+        if (Array.isArray(parsed)) {
           setItems(parsed);
         }
       }
