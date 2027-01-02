@@ -6,6 +6,7 @@ import { ThemeProvider } from '@/context/ThemeContext';
 import { PageTransitionProvider } from '@/components/motion/PageTransitionProvider';
 import { ViewMoreCursor } from '@/components/motion/ViewMoreCursor';
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from '@vercel/speed-insights/next';
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700', '800'],
@@ -63,6 +64,7 @@ export default function RootLayout({
           </CartProvider>
         </ThemeProvider>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
